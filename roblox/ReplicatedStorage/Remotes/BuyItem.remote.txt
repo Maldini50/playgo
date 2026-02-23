@@ -1,0 +1,9 @@
+Create a RemoteEvent in ReplicatedStorage named: BuyItem
+
+Example LocalScript call from UI button:
+
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local buyItemEvent = ReplicatedStorage:WaitForChild("BuyItem")
+
+-- On button click:
+buyItemEvent:FireServer("SpeedBoost")
